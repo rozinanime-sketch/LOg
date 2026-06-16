@@ -1,0 +1,17 @@
+{
+  "database_url": "postgresql://postgres:password@localhost:5432/apache_logs",
+  "secret_key": "super_secret_jwt_key_CHANGE_IN_PROD",
+  "logs": {
+    "directory": "/home/alex/log_analyzer_project/logs",
+    "file_mask": "*.log",
+    "encoding": "utf-8"
+  },
+  "cron": {
+    "enabled": true,
+    "interval_minutes": 60
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8000
+  }
+}
